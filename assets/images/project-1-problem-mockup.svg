@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" width="100%" height="100%">
+  <defs>
+    <filter id="probShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000" flood-opacity="0.1" />
+    </filter>
+  </defs>
+
+  <rect x="20" y="20" width="1060" height="600" rx="20" fill="#0F172A" stroke="#1E293B" stroke-width="2" filter="url(#probShadow)" />
+
+  <!-- Header -->
+  <circle cx="52" cy="52" r="6" fill="#EF4444" />
+  <circle cx="72" cy="52" r="6" fill="#F59E0B" />
+  <circle cx="92" cy="52" r="6" fill="#10B981" />
+  <text x="120" y="57" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="700" fill="#94A3B8">THE ARCHITECTURAL BOTTLENECK · TRADITIONAL BARE-METAL GPU HOUSING</text>
+
+  <line x1="20" y1="80" x2="1080" y2="80" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Left: The Operator Side Pain -->
+  <g transform="translate(60, 110)">
+    <rect x="0" y="0" width="460" height="470" rx="16" fill="#1E293B" stroke="#EF4444" stroke-width="1.5" />
+    
+    <rect x="20" y="20" width="150" height="28" rx="6" fill="#7F1D1D" />
+    <text x="95" y="38" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#FCA5A5" text-anchor="middle">CLOUD OPERATORS</text>
+
+    <text x="20" y="80" font-family="'Bricolage Grotesque', sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">Massive Idle GPU Waste</text>
+    <text x="20" y="106" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" fill="#94A3B8" line-height="1.5">Unsold bare-metal clusters bleed money every hour</text>
+
+    <!-- Problem Points -->
+    <g transform="translate(20, 140)">
+      <rect x="0" y="0" width="420" height="68" rx="10" fill="#0F172A" stroke="#334155" />
+      <text x="16" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#F87171">✕ Rigid 1-Year Minimum Contracts</text>
+      <text x="16" y="48" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94A3B8">Cannot sell 2-hour or 4-minute compute bursts</text>
+
+      <rect x="0" y="82" width="420" height="68" rx="10" fill="#0F172A" stroke="#334155" />
+      <text x="16" y="110" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#F87171">✕ No Hardware Partitioning Software</text>
+      <text x="16" y="130" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94A3B8">Lack tooling to split H100s into fractional vGPUs</text>
+
+      <rect x="0" y="164" width="420" height="68" rx="10" fill="#0F172A" stroke="#334155" />
+      <text x="16" y="192" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#F87171">✕ Manual Ticketing &amp; SSH Provisioning</text>
+      <text x="16" y="212" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94A3B8">Days of DevOps back-and-forth for single access</text>
+
+      <rect x="0" y="246" width="420" height="60" rx="10" fill="#450A0A" stroke="#991B1B" />
+      <text x="16" y="272" font-family="'Bricolage Grotesque', sans-serif" font-size="16" font-weight="800" fill="#FCA5A5">Result: &lt; 55% Utilization</text>
+      <text x="16" y="292" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#F87171">45% of GPU fleet sitting cold without revenue</text>
+    </g>
+  </g>
+
+  <!-- Right: The AI Developer Pain -->
+  <g transform="translate(580, 110)">
+    <rect x="0" y="0" width="460" height="470" rx="16" fill="#1E293B" stroke="#F59E0B" stroke-width="1.5" />
+    
+    <rect x="20" y="20" width="160" height="28" rx="6" fill="#78350F" />
+    <text x="100" y="38" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#FDE68A" text-anchor="middle">AI DEVELOPERS &amp; LABS</text>
+
+    <text x="20" y="80" font-family="'Bricolage Grotesque', sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">GPU Scarcity &amp; Sticker Shock</text>
+    <text x="20" y="106" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" fill="#94A3B8">Engineers locked out of building next-gen models</text>
+
+    <!-- Problem Points -->
+    <g transform="translate(20, 140)">
+      <rect x="0" y="0" width="420" height="68" rx="10" fill="#0F172A" stroke="#334155" />
+      <text x="16" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#FBBF24">✕ Upfront $50k+ Commitments</text>
+      <text x="16" y="48" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94A3B8">Hyperscalers force prohibitive long-term locks</text>
+
+      <rect x="0" y="82" width="420" height="68" rx="10" fill="#0F172A" stroke="#334155" />
+      <text x="16" y="110" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#FBBF24">✕ Complex CUDA Driver Configuration</text>
+      <text x="16" y="130" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94A3B8">4+ hours setting up libraries before running a token</text>
+
+      <rect x="0" y="164" width="420" height="68" rx="10" fill="#0F172A" stroke="#334155" />
+      <text x="16" y="192" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#FBBF24">✕ Surprise Runaway Cloud Bills</text>
+      <text x="16" y="212" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94A3B8">Idle instances running overnight cost thousands</text>
+
+      <rect x="0" y="246" width="420" height="60" rx="10" fill="#713F12" stroke="#B45309" />
+      <text x="16" y="272" font-family="'Bricolage Grotesque', sans-serif" font-size="16" font-weight="800" fill="#FEF08A">Result: Stalled AI Innovation</text>
+      <text x="16" y="292" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#FDE047">Talented engineers blocked from running models</text>
+    </g>
+  </g>
+</svg>

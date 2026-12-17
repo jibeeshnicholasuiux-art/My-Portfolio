@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="100%" height="100%">
+  <defs>
+    <filter id="shadowAdmin" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000" flood-opacity="0.12" />
+    </filter>
+    <linearGradient id="primaryGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Window Frame -->
+  <rect x="20" y="20" width="1160" height="660" rx="20" fill="#0B1120" stroke="#1E293B" stroke-width="2" filter="url(#shadowAdmin)" />
+
+  <!-- Window Controls & Header -->
+  <circle cx="50" cy="50" r="6" fill="#EF4444" />
+  <circle cx="70" cy="50" r="6" fill="#F59E0B" />
+  <circle cx="90" cy="50" r="6" fill="#10B981" />
+  <text x="120" y="55" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="700" fill="#94A3B8">HOSTED.AI OPERATOR ADMIN CONSOLE</text>
+  <rect x="980" y="38" width="170" height="26" rx="6" fill="#1E293B" />
+  <text x="1065" y="55" font-family="'JetBrains Mono', monospace" font-size="11" fill="#38BDF8" text-anchor="middle">Operator: Equinix-US-East</text>
+
+  <line x1="20" y1="76" x2="1180" y2="76" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Left Navigation Bar -->
+  <rect x="20" y="76" width="220" height="604" fill="#0F172A" />
+  <rect x="36" y="100" width="188" height="38" rx="8" fill="#2563EB" opacity="0.2" />
+  <text x="68" y="124" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="600" fill="#60A5FA">GPU Virtualization</text>
+  <circle cx="50" cy="119" r="4" fill="#60A5FA" />
+
+  <text x="68" y="166" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="500" fill="#94A3B8">Pricing &amp; Minute Rates</text>
+  <text x="68" y="206" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="500" fill="#94A3B8">Tenant Accounts</text>
+  <text x="68" y="246" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="500" fill="#94A3B8">Node Health &amp; Telemetry</text>
+  <text x="68" y="286" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="500" fill="#94A3B8">Audit &amp; Compliance</text>
+
+  <!-- Main Content Area -->
+  <!-- Stats Row -->
+  <g transform="translate(260, 100)">
+    <!-- Stat 1 -->
+    <rect x="0" y="0" width="210" height="90" rx="12" fill="#1E293B" stroke="#334155" />
+    <text x="16" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" fill="#94A3B8">ACTIVE PHYSICAL GPUS</text>
+    <text x="16" y="64" font-family="'Bricolage Grotesque', sans-serif" font-size="28" font-weight="800" fill="#F8FAFC">256 <tspan font-size="14" fill="#10B981" font-weight="600">H100 / A100</tspan></text>
+
+    <!-- Stat 2 -->
+    <rect x="230" y="0" width="210" height="90" rx="12" fill="#1E293B" stroke="#334155" />
+    <text x="246" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" fill="#94A3B8">VIRTUAL vGPUS SLICED</text>
+    <text x="246" y="64" font-family="'Bricolage Grotesque', sans-serif" font-size="28" font-weight="800" fill="#38BDF8">1,024 <tspan font-size="14" fill="#94A3B8" font-weight="600">instances</tspan></text>
+
+    <!-- Stat 3 -->
+    <rect x="460" y="0" width="210" height="90" rx="12" fill="#1E293B" stroke="#334155" />
+    <text x="476" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" fill="#94A3B8">REVENUE RUN-RATE</text>
+    <text x="476" y="64" font-family="'Bricolage Grotesque', sans-serif" font-size="28" font-weight="800" fill="#F59E0B">$0.042<tspan font-size="14" fill="#94A3B8" font-weight="600">/gpu/min</tspan></text>
+
+    <!-- Stat 4 -->
+    <rect x="690" y="0" width="210" height="90" rx="12" fill="#1E293B" stroke="#334155" />
+    <text x="706" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" fill="#94A3B8">UTILIZATION EFFICIENCY</text>
+    <text x="706" y="64" font-family="'Bricolage Grotesque', sans-serif" font-size="28" font-weight="800" fill="#10B981">94.8% <tspan font-size="14" fill="#10B981" font-weight="600">↑ +38%</tspan></text>
+  </g>
+
+  <!-- GPU Slicing Table -->
+  <g transform="translate(260, 215)">
+    <rect x="0" y="0" width="900" height="430" rx="14" fill="#1E293B" stroke="#334155" />
+    
+    <!-- Table Header -->
+    <text x="24" y="36" font-family="'Bricolage Grotesque', sans-serif" font-size="18" font-weight="750" fill="#F8FAFC">GPU Fleet Partitioning &amp; Real-Time Allocation</text>
+    <rect x="740" y="16" width="136" height="32" rx="8" fill="#2563EB" />
+    <text x="808" y="37" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">+ Slice New Cluster</text>
+
+    <!-- Table Columns -->
+    <rect x="16" y="60" width="868" height="34" rx="6" fill="#0F172A" opacity="0.6" />
+    <text x="32" y="82" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#94A3B8">CLUSTER NODE</text>
+    <text x="180" y="82" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#94A3B8">HARDWARE TIER</text>
+    <text x="320" y="82" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#94A3B8">VIRTUAL SLICES</text>
+    <text x="460" y="82" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#94A3B8">MINUTE RATE</text>
+    <text x="590" y="82" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#94A3B8">ACTIVE TENANTS</text>
+    <text x="730" y="82" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#94A3B8">STATUS</text>
+
+    <!-- Row 1 -->
+    <g transform="translate(16, 102)">
+      <text x="16" y="22" font-family="'JetBrains Mono', monospace" font-size="13" fill="#E2E8F0">node-us-east-01</text>
+      <text x="164" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" fill="#F8FAFC" font-weight="600">8× NVIDIA H100 80GB</text>
+      <text x="304" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" fill="#38BDF8">32 vGPU (MIG 2g.20gb)</text>
+      <text x="444" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" fill="#F59E0B" font-weight="600">$0.048 / min</text>
+      <text x="574" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" fill="#E2E8F0">ScaleAI, Anthropic</text>
+      <rect x="710" y="6" width="80" height="24" rx="12" fill="#065F46" />
+      <text x="750" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#34D399" text-anchor="middle">ONLINE</text>
+      <line x1="0" y1="36" x2="868" y2="36" stroke="#334155" opacity="0.6" />
+    </g>
+
+    <!-- Row 2 -->
+    <g transform="translate(16, 146)">
+      <text x="16" y="22" font-family="'JetBrains Mono', monospace" font-size="13" fill="#E2E8F0">node-us-east-02</text>
+      <text x="164" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" fill="#F8FAFC" font-weight="600">8× NVIDIA H100 80GB</text>
+      <text x="304" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" fill="#38BDF8">16 vGPU (MIG 4g.40gb)</text>
+      <text x="444" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" fill="#F59E0B" font-weight="600">$0.082 / min</text>
+      <text x="574" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" fill="#E2E8F0">Cohere, Mistral</text>
+      <rect x="710" y="6" width="80" height="24" rx="12" fill="#065F46" />
+      <text x="750" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#34D399" text-anchor="middle">ONLINE</text>
+      <line x1="0" y1="36" x2="868" y2="36" stroke="#334155" opacity="0.6" />
+    </g>
+
+    <!-- Row 3 -->
+    <g transform="translate(16, 190)">
+      <text x="16" y="22" font-family="'JetBrains Mono', monospace" font-size="13" fill="#E2E8F0">node-eu-west-01</text>
+      <text x="164" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" fill="#F8FAFC" font-weight="600">4× NVIDIA A100 80GB</text>
+      <text x="304" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" fill="#38BDF8">28 vGPU (MIG 1g.10gb)</text>
+      <text x="444" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" fill="#F59E0B" font-weight="600">$0.024 / min</text>
+      <text x="574" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" fill="#E2E8F0">DeepL Labs, TU Munich</text>
+      <rect x="710" y="6" width="80" height="24" rx="12" fill="#065F46" />
+      <text x="750" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#34D399" text-anchor="middle">ONLINE</text>
+      <line x1="0" y1="36" x2="868" y2="36" stroke="#334155" opacity="0.6" />
+    </g>
+
+    <!-- Interactive Overlay Tag -->
+    <g transform="translate(250, 270)">
+      <rect x="0" y="0" width="400" height="70" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5" filter="url(#shadowAdmin)" />
+      <circle cx="36" cy="35" r="14" fill="#2563EB" opacity="0.2" />
+      <path d="M30 35 L34 39 L42 31" stroke="#38BDF8" stroke-width="2.5" fill="none" stroke-linecap="round" />
+      <text x="64" y="30" font-family="'Bricolage Grotesque', sans-serif" font-size="15" font-weight="750" fill="#F8FAFC">Operator Governance Console</text>
+      <text x="64" y="52" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#94A3B8">Partitioning bare-metal GPUs into monetized minute-slices</text>
+    </g>
+  </g>
+</svg>

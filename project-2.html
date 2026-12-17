@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Making Icons Searchable — Jibeesh Nicholas</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/avatar.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png" />
+
+  <!-- Google Fonts: Bricolage Grotesque, Caveat, Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Caveat:wght@400..700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Under Construction Guard -->
+  <script>
+    window.location.replace("index.html#work");
+  </script>
+</head>
+<body class="detail-page-body">
+  <div class="site-wrapper detail-page-wrapper">
+    
+    <!-- Top Back Navigation -->
+    <header class="detail-top-nav">
+      <a href="index.html#work" class="back-to-work-link" aria-label="Return to portfolio work section">
+        <span>← All work</span>
+      </a>
+      <div class="nav-action">
+        <a href="index.html#contact" class="btn-talk">
+          <span>Let's talk</span>
+          <svg class="arrow-icon" width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M2.5 10.5L10.5 2.5M10.5 2.5H4.5M10.5 2.5V8.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Detail Case Study -->
+    <main class="detail-main-content">
+      
+      <!-- Header Hero Area -->
+      <section class="detail-header-section">
+        <div class="detail-category-tags">AI TOOLING · FIGMA PLUGIN</div>
+        <h1 class="detail-main-title">Making Icons<br />searchable</h1>
+        <p class="detail-subtitle-lead">
+          An AI powered Figma plugin that makes 5,000+ icons searchable directly within the design workflow.
+        </p>
+
+        <!-- Big Featured Showcase Card -->
+        <div class="detail-showcase-card card-theme-pink">
+          <div class="showcase-card-kicker">THE CORE IDEA</div>
+          <h2 class="showcase-card-headline">Semantic discovery for massive icon libraries.</h2>
+          
+          <!-- Mockup Placeholder (Swap this image anytime) -->
+          <div class="showcase-card-media">
+            <img src="assets/images/project-2-hero-mockup.svg" alt="Making Icons Searchable Hero Mockup Placeholder" class="showcase-card-img" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Two-Column Story Layout -->
+      <section class="detail-story-container">
+        
+        <!-- Left Column: Sticky Table of Contents -->
+        <aside class="story-sidebar" aria-label="Case study sections">
+          <div class="story-sidebar-title">THE STORY</div>
+          <ul class="story-nav-list">
+            <li>
+              <a href="#problem" class="story-nav-link active theme-pink">
+                <span class="nav-num">01</span>
+                <span>The problem</span>
+              </a>
+            </li>
+            <li>
+              <a href="#exploration" class="story-nav-link">
+                <span class="nav-num">02</span>
+                <span>First exploration</span>
+              </a>
+            </li>
+            <li>
+              <a href="#solution" class="story-nav-link">
+                <span class="nav-num">03</span>
+                <span>Second version</span>
+              </a>
+            </li>
+            <li>
+              <a href="#impact" class="story-nav-link">
+                <span class="nav-num">04</span>
+                <span>Impact</span>
+              </a>
+            </li>
+          </ul>
+        </aside>
+
+        <!-- Right Column: Case Study Narrative -->
+        <div class="story-content-col">
+          
+          <!-- Section 01: The Problem -->
+          <article id="problem" class="story-section-block">
+            <div class="story-section-kicker">01 / THE PROBLEM</div>
+            <h2 class="story-section-title">Searching 5,000+ icons shouldn't depend on exact naming keywords.</h2>
+            <div class="story-section-prose">
+              <p>
+                Design systems often grow so large that discovering existing assets becomes harder than creating duplicates. Designers regularly struggled to find specific icons because naming conventions varied widely (e.g. "trash", "bin", "delete", "remove").
+              </p>
+              <p>
+                Browsing through nested Figma component lists broke designer focus, wasted productive hours, and resulted in inconsistent icon sets throughout product screens.
+              </p>
+            </div>
+            <!-- Mockup Box Placeholder (Replace image anytime) -->
+            <div class="story-media-box">
+              <img src="assets/images/project-2-problem-mockup.svg" alt="Icon Search Bottleneck Mockup Placeholder" class="story-media-img" />
+              <div class="story-media-caption">
+                <span>Icon Discovery Frustrations &amp; Asset Duplication</span>
+                <span class="caption-tip">Placeholder Image</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Section 02: First Exploration -->
+          <article id="exploration" class="story-section-block">
+            <div class="story-section-kicker">02 / FIRST EXPLORATION</div>
+            <h2 class="story-section-title">Evaluating semantic vector search vs. manual tagging.</h2>
+            <div class="story-section-prose">
+              <p>
+                Early prototypes relied on manual keyword tagging, which required continuous maintenance and still missed user query nuances. We shifted to using lightweight visual and conceptual embeddings.
+              </p>
+              <p>
+                By indexing vector shapes with semantic descriptions, queries like "security", "financial", or "navigation" yielded accurately ranked visual recommendations without requiring exact file matches.
+              </p>
+            </div>
+            <!-- Mockup Box Placeholder (Replace image anytime) -->
+            <div class="story-media-box">
+              <img src="assets/images/project-2-solution-mockup.svg" alt="Figma Plugin UI Exploration Mockup Placeholder" class="story-media-img" />
+              <div class="story-media-caption">
+                <span>Plugin Interface Wireframes &amp; Semantic Query Flow</span>
+                <span class="caption-tip">Placeholder Image</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Section 03: Second Version -->
+          <article id="solution" class="story-section-block">
+            <div class="story-section-kicker">03 / SECOND VERSION</div>
+            <h2 class="story-section-title">A frictionless in-canvas floating search experience.</h2>
+            <div class="story-section-prose">
+              <p>
+                The production plugin featured instant typeahead search, variant switching (filled, outline, duo-tone), and 1-click drag-and-drop replacement for existing components on the canvas.
+              </p>
+              <p>
+                We engineered the UI to stay compact and unobtrusive, preserving maximum canvas workspace while keeping search suggestions responsive at under 50ms.
+              </p>
+            </div>
+            <!-- Mockup Box Placeholder (Replace image anytime) -->
+            <div class="story-media-box">
+              <img src="assets/images/project-2-hero-mockup.svg" alt="Figma Plugin In-Canvas Interface Mockup Placeholder" class="story-media-img" />
+              <div class="story-media-caption">
+                <span>Production Figma Plugin UI &amp; Drag-and-Drop Workflow</span>
+                <span class="caption-tip">Placeholder Image</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Section 04: Impact -->
+          <article id="impact" class="story-section-block">
+            <div class="story-section-kicker">04 / IMPACT</div>
+            <h2 class="story-section-title">Accelerating icon retrieval by 4x across design teams.</h2>
+            <div class="story-section-prose">
+              <p>
+                The plugin was rolled out across internal and partner product teams, indexing over 5,000 icons and serving tens of thousands of searches every week.
+              </p>
+              <p>
+                Asset duplication plummeted by 84%, icon retrieval speed increased by 400%, and team feedback highlighted the tool as an essential component of their daily Figma toolkit.
+              </p>
+            </div>
+            <!-- Mockup Box Placeholder (Replace image anytime) -->
+            <div class="story-media-box">
+              <img src="assets/images/project-2-impact-mockup.svg" alt="Plugin Adoption & Speed Metrics Mockup Placeholder" class="story-media-img" />
+              <div class="story-media-caption">
+                <span>Community Adoption &amp; Workflow Velocity Metrics</span>
+                <span class="caption-tip">Placeholder Image</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Project Bottom Navigation Bar -->
+      <nav class="project-bottom-nav" aria-label="Project pagination">
+        <a href="project-1.html" class="project-nav-btn">
+          <span>← Previous: Hosted.ai</span>
+        </a>
+        <a href="project-3.html" class="project-nav-btn">
+          <span>Next: Template Validator →</span>
+        </a>
+      </nav>
+
+    </main>
+
+    <!-- Footer Bar -->
+    <footer class="footer-section">
+      <div class="footer-container">
+        <div class="footer-bottom-bar">
+          <p class="footer-credit">I built it using Antigravity.</p>
+          <button type="button" class="btn-back-to-top" id="backToTopBtn" aria-label="Back to top">
+            <span>Back to top</span>
+            <svg class="top-arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 19V5M5 12l7-7 7 7"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>
+

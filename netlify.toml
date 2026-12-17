@@ -1,0 +1,9 @@
+# Netlify Configuration for Jibeesh Portfolio
+[build]
+  publish = "."
+
+[build.processing]
+  skip_processing = false
+
+[build.processing.html]
+  pretty_urls = true

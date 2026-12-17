@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Making spare GPU capacity something people can buy — Jibeesh Nicholas</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/avatar.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png" />
+
+  <!-- Google Fonts: Bricolage Grotesque, Caveat, Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Caveat:wght@400..700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="detail-page-body">
+  <div class="site-wrapper detail-page-wrapper">
+    
+    <!-- Top Back Navigation -->
+    <header class="detail-top-nav">
+      <a href="index.html#work" class="back-to-work-link" aria-label="Return to portfolio work section">
+        <span>← All work</span>
+      </a>
+      <div class="nav-action">
+        <a href="index.html#contact" class="btn-talk">
+          <span>Let's talk</span>
+          <svg class="arrow-icon" width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M2.5 10.5L10.5 2.5M10.5 2.5H4.5M10.5 2.5V8.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Detail Case Study -->
+    <main class="detail-main-content">
+      
+      <!-- Header Hero Area -->
+      <section class="detail-header-section">
+        <div class="detail-category-tags">AI INFRASTRUCTURE · GPU CLOUD PLATFORM</div>
+        <h1 class="detail-main-title">Making spare GPU capacity<br />something people can buy</h1>
+        <p class="detail-subtitle-lead">
+          Hosted.ai enables cloud providers to virtualize and monetize GPUs by the minute. We designed the Operator Admin Console and Customer User Panel.
+        </p>
+
+        <!-- Featured Showcase Image -->
+        <div class="detail-showcase-hero-image-wrap">
+          <img src="assets/images/hosted-ai-showcase.jpg?v=3" alt="Hosted.ai Operator Admin Console and Customer User Panel" class="detail-showcase-hero-img" />
+        </div>
+      </section>
+
+      <!-- Two-Column Story Layout -->
+      <section class="detail-story-container">
+        
+        <!-- Left Column: Sticky Table of Contents -->
+        <aside class="story-sidebar" aria-label="Case study sections">
+          <div class="story-sidebar-title">THE STORY</div>
+          <ul class="story-nav-list">
+            <li>
+              <a href="#background" class="story-nav-link active theme-blue">
+                <span class="nav-num">01</span>
+                <span>Background</span>
+              </a>
+            </li>
+            <li>
+              <a href="#problem" class="story-nav-link theme-blue">
+                <span class="nav-num">02</span>
+                <span>The problem</span>
+              </a>
+            </li>
+            <li>
+              <a href="#admin-console" class="story-nav-link theme-blue">
+                <span class="nav-num">03</span>
+                <span>Admin Console</span>
+              </a>
+            </li>
+            <li>
+              <a href="#user-panel" class="story-nav-link theme-blue">
+                <span class="nav-num">04</span>
+                <span>User Panel</span>
+              </a>
+            </li>
+            <li>
+              <a href="#impact" class="story-nav-link theme-blue">
+                <span class="nav-num">05</span>
+                <span>Impact</span>
+              </a>
+            </li>
+          </ul>
+        </aside>
+
+        <!-- Right Column: Case Study Narrative -->
+        <div class="story-content-col">
+          
+          <!-- Section 01: Background -->
+          <article id="background" class="story-section-block">
+            <div class="story-section-kicker">01 / BACKGROUND</div>
+            <h2 class="story-section-title">What hosted.ai does</h2>
+            <div class="story-section-prose">
+              <p>
+                AI tools like chatbots and image generators run on very powerful, very expensive computer chips called <strong>GPUs</strong>. Most businesses don't buy them. They rent them from companies that own large numbers of them.
+              </p>
+              <p>
+                The usual way to rent them out is one machine per customer. Customers rarely use the full machine, so a lot of paid-for power sits idle.
+              </p>
+              <p>
+                hosted.ai's technology splits one machine into smaller pieces so several customers can share it, each paying only for what they use. It works a bit like a co-working space that rents out desks instead of whole offices.
+              </p>
+            </div>
+
+            <!-- The Idea in One Picture Card -->
+            <div class="idea-picture-card">
+              <div class="idea-picture-kicker">THE IDEA IN ONE PICTURE</div>
+              <div class="idea-picture-grid">
+                
+                <!-- Left: Before -->
+                <div class="idea-card idea-card-before">
+                  <h3 class="idea-card-title">Before</h3>
+                  <div class="gpu-rack-mock">
+                    <div class="gpu-slot-grid" aria-label="16 compute slots with 3 active and 13 idle">
+                      <div class="gpu-slot filled"></div>
+                      <div class="gpu-slot filled"></div>
+                      <div class="gpu-slot filled"></div>
+                      <div class="gpu-slot empty"></div>
+                      <div class="gpu-slot empty"></div>
+                      <div class="gpu-slot empty"></div>
+                      <div class="gpu-slot empty"></div>
+                      <div class="gpu-slot empty"></div>
+                      <div class="gpu-slot empty"></div>
+                      <div class="gpu-slot empty"></div>
+                      <div class="gpu-slot empty"></div>
+                      <div class="gpu-slot empty"></div>
+                      <div class="gpu-slot empty"></div>
+                      <div class="gpu-slot empty"></div>
+                      <div class="gpu-slot empty"></div>
+                      <div class="gpu-slot empty"></div>
+                    </div>
+                  </div>
+                  <p class="idea-card-desc">
+                    One customer rents the whole machine and uses only part of it. The rest goes to waste.
+                  </p>
+                </div>
+
+                <!-- Right: With hosted.ai -->
+                <div class="idea-card idea-card-after">
+                  <h3 class="idea-card-title">With hosted.ai</h3>
+                  <div class="gpu-rack-mock dark-inset">
+                    <div class="gpu-slot-grid" aria-label="16 compute slots with 15 active and 1 idle">
+                      <div class="gpu-slot filled"></div>
+                      <div class="gpu-slot filled"></div>
+                      <div class="gpu-slot filled"></div>
+                      <div class="gpu-slot filled"></div>
+                      <div class="gpu-slot filled"></div>
+                      <div class="gpu-slot filled"></div>
+                      <div class="gpu-slot filled"></div>
+                      <div class="gpu-slot filled"></div>
+                      <div class="gpu-slot filled"></div>
+                      <div class="gpu-slot filled"></div>
+                      <div class="gpu-slot filled"></div>
+                      <div class="gpu-slot filled"></div>
+                      <div class="gpu-slot filled"></div>
+                      <div class="gpu-slot empty"></div>
+                      <div class="gpu-slot filled"></div>
+                      <div class="gpu-slot filled"></div>
+                    </div>
+                  </div>
+                  <p class="idea-card-desc">
+                    Many customers share the same machine, so far less of it sits unused.
+                  </p>
+                </div>
+
+              </div>
+            </div>
+          </article>
+
+          <!-- Section 02: The Problem -->
+          <article id="problem" class="story-section-block">
+            <div class="story-section-kicker">02 / THE PROBLEM</div>
+            <h2 class="story-section-title">Expensive GPUs were sitting idle</h2>
+            <div class="story-section-prose">
+              <p>
+                A GPU is the most expensive thing in a data centre. Most providers still rent them the old way: one whole card, to one customer, often for a month at a time. When that customer isn't using it at full load, the spare capacity can't be sold to anyone else.</p>
+              <p>
+                hosted.ai's platform fixes this under the hood. It pools cards, splits them into virtual GPUs sized by memory (vRAM) and compute (TFLOPs), lets providers sell more virtual capacity than they physically have, and meters every minute.</p>
+              <p>
+                That kind of system is only worth something if people can run it. The engine worked. What was missing was a product that a provider's ops team could set up, that their customers could buy from without help, and that finance would trust when the invoice arrived.</p>
+            </div>
+
+            <!-- Problem Statement Information Component -->
+            <div class="problem-statement-card">
+              <span class="problem-statement-kicker">PROBLEM STATEMENT</span>
+              <p class="problem-statement-text">
+                How might we let companies share their AI computers with many customers in a way that is easy to manage, easy to buy, and easy to trust?
+              </p>
+            </div>
+
+            <!-- Problem Section Media -->
+            <div class="story-media-box">
+              <img src="assets/images/hosted-ai-problem-hardware.jpg?v=2" alt="Bare-metal NVIDIA H100 GPU clusters sitting idle in datacenter rack" class="story-media-img" />
+              <div class="story-media-caption">
+                <span>Datacenter GPU Infrastructure: Millions in idle bare-metal NVIDIA H100 clusters locked into rigid monthly leases</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Section 03: Operator Admin Console -->
+          <article id="admin-console" class="story-section-block">
+            <div class="story-section-kicker">03 / OPERATOR ADMIN CONSOLE</div>
+            <h2 class="story-section-title">See everything, then fix what matters</h2>
+            <div class="story-section-prose">
+              <p>
+                The Admin panel is for the company that owns the machines. Their machines are spread across many cities, rented by many customers, and running all day. Running the business well comes down to three questions: where everything is, what's working, and what's sitting idle and earning nothing.
+              </p>
+              <p>
+                Before this, getting those answers meant digging through technical tools, spreadsheets and command lines. We set out to put them on one screen that anyone on the operations team could read in seconds.
+              </p>
+            </div>
+
+            <!-- 2x2 Admin Console Screens Grid -->
+            <div class="admin-console-grid-2x2">
+              
+              <!-- 1. Dashboard -->
+              <div class="admin-grid-card">
+                <div class="admin-grid-media" data-lightbox-src="assets/images/Dashboard.png" data-caption="1. Dashboard — Location map, coverage status, and site health">
+                  <img src="assets/images/Dashboard.png" alt="Hosted.ai Operator Admin Console - Dashboard location map and status" loading="lazy" />
+                  <div class="admin-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="admin-grid-body">
+                  <h3 class="admin-grid-title"><span class="admin-title-num">1.</span> Dashboard</h3>
+                  <p class="admin-grid-desc">
+                    A map of every location. Counts for mapped, active and inactive locations sit above a map of the infrastructure, with a list of sites and their status beside it. Operators can see where they have coverage and which sites need attention before opening anything else.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 2. Instances -->
+              <div class="admin-grid-card">
+                <div class="admin-grid-media" data-lightbox-src="assets/images/Instances.png" data-caption="2. Instances — Workload list, node filters, ownership, and runtime state">
+                  <img src="assets/images/Instances.png" alt="Hosted.ai Operator Admin Console - Instances workload list and filters" loading="lazy" />
+                  <div class="admin-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="admin-grid-body">
+                  <h3 class="admin-grid-title"><span class="admin-title-num">2.</span> Instances</h3>
+                  <p class="admin-grid-desc">
+                    Every workload, in one list. Total, running, stopped and failed instances are counted at the top. The list below filters by region, team, node and resource group. Each row shows where the instance runs, who owns it, its resources and its current state.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 3. GPUs -->
+              <div class="admin-grid-card">
+                <div class="admin-grid-media" data-lightbox-src="assets/images/GPUs.png" data-caption="3. GPUs — Used and unused inventory, assigned pools, and saleable cards">
+                  <img src="assets/images/GPUs.png" alt="Hosted.ai Operator Admin Console - GPUs fleet inventory and allocation" loading="lazy" />
+                  <div class="admin-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="admin-grid-body">
+                  <h3 class="admin-grid-title"><span class="admin-title-num">3.</span> GPUs</h3>
+                  <p class="admin-grid-desc">
+                    Every card, used or unused. Total, used and unused GPUs appear as headline numbers. Tabs split the list into All, Assigned and Unassigned. The Unassigned tab shows exactly which cards are free to be added to a pool and sold.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 4. GPU pool detail -->
+              <div class="admin-grid-card">
+                <div class="admin-grid-media" data-lightbox-src="assets/images/GPU-pool-detail.png" data-caption="4. GPU pool detail — Node utilization ring, capacity telemetry, and pricing control">
+                  <img src="assets/images/GPU-pool-detail.png" alt="Hosted.ai Operator Admin Console - GPU pool detail and utilization rings" loading="lazy" />
+                  <div class="admin-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="admin-grid-body">
+                  <h3 class="admin-grid-title"><span class="admin-title-num">4.</span> GPU pool detail</h3>
+                  <p class="admin-grid-desc">
+                    What's in a pool and how hard it's working. A pool page, such as Tesla A100 Pool_For Prod, lists every card in that pool with its region, node, resource group and a utilisation ring. Operators can check whether a pool is overloaded or underused before they change its pricing or capacity.
+                  </p>
+                </div>
+              </div>
+
+            </div>
+          </article>
+
+          <!-- Section 04: Customer User Panel -->
+          <article id="user-panel" class="story-section-block">
+            <div class="story-section-kicker">04 / CUSTOMER USER PANEL</div>
+            <h2 class="story-section-title">Buying computing power, made simple.</h2>
+            <div class="story-section-prose">
+              <p>
+                The User panel is for the customer: a company renting AI computing power for its team. They don't care about servers or cables. They want to get started quickly, keep their team organised and secure, get their work running, and know exactly what they'll pay.
+              </p>
+              <p>
+                The hard part is that this audience is wide. A developer wants to start work in minutes, a manager wants control over people and spending, and a finance person wants a bill that makes sense. We designed one product that serves all three without overwhelming any of them.
+              </p>
+            </div>
+            <!-- 3-in-a-Row User Panel Screens Grid (19 Screens) -->
+            <div class="user-panel-grid-3col">
+              <!-- 1. Sign up -->
+              <div class="user-grid-card">
+                <div class="user-grid-media" data-lightbox-src="assets/images/user_panel/Create%20account%20(Password%20not%20valid).png" data-caption="1. Sign up — Password rules are shown up front, in red, so you know exactly what's missing.">
+                  <img src="assets/images/user_panel/Create%20account%20(Password%20not%20valid).png" alt="Hosted.ai Customer User Panel - Sign up" loading="lazy" />
+                  <div class="user-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="user-grid-body">
+                  <h3 class="user-grid-title"><span class="user-title-num">1.</span> Sign up</h3>
+                  <p class="user-grid-desc">
+                    Password rules are shown up front, in red, so you know exactly what's missing.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 2. Ready to go -->
+              <div class="user-grid-card">
+                <div class="user-grid-media" data-lightbox-src="assets/images/user_panel/Create%20account%20(Password%20valid).png" data-caption="2. Ready to go — Every rule turns green, so you know you're ready to continue.">
+                  <img src="assets/images/user_panel/Create%20account%20(Password%20valid).png" alt="Hosted.ai Customer User Panel - Ready to go" loading="lazy" />
+                  <div class="user-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="user-grid-body">
+                  <h3 class="user-grid-title"><span class="user-title-num">2.</span> Ready to go</h3>
+                  <p class="user-grid-desc">
+                    Every rule turns green, so you know you're ready to continue.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 3. Team home -->
+              <div class="user-grid-card">
+                <div class="user-grid-media" data-lightbox-src="assets/images/user_panel/Teams%20(Overview).png" data-caption="3. Team home — Your whole team at a glance: how much you've used and whether everything is OK.">
+                  <img src="assets/images/user_panel/Teams%20(Overview).png" alt="Hosted.ai Customer User Panel - Team home" loading="lazy" />
+                  <div class="user-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="user-grid-body">
+                  <h3 class="user-grid-title"><span class="user-title-num">3.</span> Team home</h3>
+                  <p class="user-grid-desc">
+                    Your whole team at a glance: how much you've used and whether everything is OK.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 4. Team members -->
+              <div class="user-grid-card">
+                <div class="user-grid-media" data-lightbox-src="assets/images/user_panel/Teams%20(Members).png" data-caption="4. Team members — See who's on the team and what they can do, and add people in one click.">
+                  <img src="assets/images/user_panel/Teams%20(Members).png" alt="Hosted.ai Customer User Panel - Team members" loading="lazy" />
+                  <div class="user-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="user-grid-body">
+                  <h3 class="user-grid-title"><span class="user-title-num">4.</span> Team members</h3>
+                  <p class="user-grid-desc">
+                    See who's on the team and what they can do, and add people in one click.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 5. All instances -->
+              <div class="user-grid-card">
+                <div class="user-grid-media" data-lightbox-src="assets/images/user_panel/Instances_Listing.png" data-caption="5. All instances — Every instance across your company in one list, with live status and on/off control.">
+                  <img src="assets/images/user_panel/Instances_Listing.png" alt="Hosted.ai Customer User Panel - All instances" loading="lazy" />
+                  <div class="user-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="user-grid-body">
+                  <h3 class="user-grid-title"><span class="user-title-num">5.</span> All instances</h3>
+                  <p class="user-grid-desc">
+                    Every instance across your company in one list, with live status and on/off control.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 6. Create an instance -->
+              <div class="user-grid-card">
+                <div class="user-grid-media" data-lightbox-src="assets/images/user_panel/Instance%20creation.png" data-caption="6. Create an instance — Set up step by step as a visual flow, and change any step in one click.">
+                  <img src="assets/images/user_panel/Instance%20creation.png" alt="Hosted.ai Customer User Panel - Create an instance" loading="lazy" />
+                  <div class="user-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="user-grid-body">
+                  <h3 class="user-grid-title"><span class="user-title-num">6.</span> Create an instance</h3>
+                  <p class="user-grid-desc">
+                    Set up step by step as a visual flow, and change any step in one click.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 7. Instance overview -->
+              <div class="user-grid-card">
+                <div class="user-grid-media" data-lightbox-src="assets/images/user_panel/Pod%20Instance_Overview%20(Pod+GPUaaS).png" data-caption="7. Instance overview — Everything about one instance on one page, with Turn off and Restart a click away.">
+                  <img src="assets/images/user_panel/Pod%20Instance_Overview%20(Pod+GPUaaS).png" alt="Hosted.ai Customer User Panel - Instance overview" loading="lazy" />
+                  <div class="user-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="user-grid-body">
+                  <h3 class="user-grid-title"><span class="user-title-num">7.</span> Instance overview</h3>
+                  <p class="user-grid-desc">
+                    Everything about one instance on one page, with Turn off and Restart a click away.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 8. Connect to an instance -->
+              <div class="user-grid-card">
+                <div class="user-grid-media" data-lightbox-src="assets/images/user_panel/Pod%20Instance_Access%20(Pod+GPUaaS).png" data-caption="8. Connect to an instance — Copy connection details and open every tool in one click.">
+                  <img src="assets/images/user_panel/Pod%20Instance_Access%20(Pod+GPUaaS).png" alt="Hosted.ai Customer User Panel - Connect to an instance" loading="lazy" />
+                  <div class="user-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="user-grid-body">
+                  <h3 class="user-grid-title"><span class="user-title-num">8.</span> Connect to an instance</h3>
+                  <p class="user-grid-desc">
+                    Copy connection details and open every tool in one click.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 9. Instance usage -->
+              <div class="user-grid-card">
+                <div class="user-grid-media" data-lightbox-src="assets/images/user_panel/Pod%20Instance_Metrics%20(Pod+GPUaaS).png" data-caption="9. Instance usage — Usage over time in two clear charts, so there are no surprises on the bill.">
+                  <img src="assets/images/user_panel/Pod%20Instance_Metrics%20(Pod+GPUaaS).png" alt="Hosted.ai Customer User Panel - Instance usage" loading="lazy" />
+                  <div class="user-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="user-grid-body">
+                  <h3 class="user-grid-title"><span class="user-title-num">9.</span> Instance usage</h3>
+                  <p class="user-grid-desc">
+                    Usage over time in two clear charts, so there are no surprises on the bill.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 10. Billing -->
+              <div class="user-grid-card">
+                <div class="user-grid-media" data-lightbox-src="assets/images/user_panel/Teams%20Billing%20(GPUaaS).png" data-caption="10. Billing — From the invoice down to the hour. Darker colour means higher cost.">
+                  <img src="assets/images/user_panel/Teams%20Billing%20(GPUaaS).png" alt="Hosted.ai Customer User Panel - Billing" loading="lazy" />
+                  <div class="user-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="user-grid-body">
+                  <h3 class="user-grid-title"><span class="user-title-num">10.</span> Billing</h3>
+                  <p class="user-grid-desc">
+                    From the invoice down to the hour. Darker colour means higher cost.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 11. Team security -->
+              <div class="user-grid-card">
+                <div class="user-grid-media" data-lightbox-src="assets/images/user_panel/Teams%20(Whitelist%20domains).png" data-caption="11. Team security — Three switches that decide who can join and how they log in.">
+                  <img src="assets/images/user_panel/Teams%20(Whitelist%20domains).png" alt="Hosted.ai Customer User Panel - Team security" loading="lazy" />
+                  <div class="user-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="user-grid-body">
+                  <h3 class="user-grid-title"><span class="user-title-num">11.</span> Team security</h3>
+                  <p class="user-grid-desc">
+                    Three switches that decide who can join and how they log in.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 12. Two-step login prompt -->
+              <div class="user-grid-card">
+                <div class="user-grid-media" data-lightbox-src="assets/images/user_panel/2FA.png" data-caption="12. Two-step login prompt — A clear, friendly prompt instead of a sudden lockout.">
+                  <img src="assets/images/user_panel/2FA.png" alt="Hosted.ai Customer User Panel - Two-step login prompt" loading="lazy" />
+                  <div class="user-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="user-grid-body">
+                  <h3 class="user-grid-title"><span class="user-title-num">12.</span> Two-step login prompt</h3>
+                  <p class="user-grid-desc">
+                    A clear, friendly prompt instead of a sudden lockout.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 13. Activity history -->
+              <div class="user-grid-card">
+                <div class="user-grid-media" data-lightbox-src="assets/images/user_panel/Teams%20(Audit%20logs).png" data-caption="13. Activity history — A full history of who did what and when.">
+                  <img src="assets/images/user_panel/Teams%20(Audit%20logs).png" alt="Hosted.ai Customer User Panel - Activity history" loading="lazy" />
+                  <div class="user-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="user-grid-body">
+                  <h3 class="user-grid-title"><span class="user-title-num">13.</span> Activity history</h3>
+                  <p class="user-grid-desc">
+                    A full history of who did what and when.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 14. My profile -->
+              <div class="user-grid-card">
+                <div class="user-grid-media" data-lightbox-src="assets/images/user_panel/My%20profile_Landing.png" data-caption="14. My profile — Your details on one clean page.">
+                  <img src="assets/images/user_panel/My%20profile_Landing.png" alt="Hosted.ai Customer User Panel - My profile" loading="lazy" />
+                  <div class="user-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="user-grid-body">
+                  <h3 class="user-grid-title"><span class="user-title-num">14.</span> My profile</h3>
+                  <p class="user-grid-desc">
+                    Your details on one clean page.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 15. Notifications -->
+              <div class="user-grid-card">
+                <div class="user-grid-media" data-lightbox-src="assets/images/user_panel/Notifications_Landing.png" data-caption="15. Notifications — Every alert in one list, sorted by how urgent it is.">
+                  <img src="assets/images/user_panel/Notifications_Landing.png" alt="Hosted.ai Customer User Panel - Notifications" loading="lazy" />
+                  <div class="user-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="user-grid-body">
+                  <h3 class="user-grid-title"><span class="user-title-num">15.</span> Notifications</h3>
+                  <p class="user-grid-desc">
+                    Every alert in one list, sorted by how urgent it is.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 16. Company sign-in options -->
+              <div class="user-grid-card">
+                <div class="user-grid-media" data-lightbox-src="assets/images/user_panel/Global%20security_SSO_Turned%20on.png" data-caption="16. Company sign-in options — Pick sign-in options with checkboxes and test them before they go live.">
+                  <img src="assets/images/user_panel/Global%20security_SSO_Turned%20on.png" alt="Hosted.ai Customer User Panel - Company sign-in options" loading="lazy" />
+                  <div class="user-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="user-grid-body">
+                  <h3 class="user-grid-title"><span class="user-title-num">16.</span> Company sign-in options</h3>
+                  <p class="user-grid-desc">
+                    Pick sign-in options with checkboxes and test them before they go live.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 17. Company branding -->
+              <div class="user-grid-card">
+                <div class="user-grid-media" data-lightbox-src="assets/images/user_panel/Upload%20logo.png" data-caption="17. Company branding — Make it yours: upload a logo and see where it shows up.">
+                  <img src="assets/images/user_panel/Upload%20logo.png" alt="Hosted.ai Customer User Panel - Company branding" loading="lazy" />
+                  <div class="user-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="user-grid-body">
+                  <h3 class="user-grid-title"><span class="user-title-num">17.</span> Company branding</h3>
+                  <p class="user-grid-desc">
+                    Make it yours: upload a logo and see where it shows up.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 18. Create a ready-made setup -->
+              <div class="user-grid-card">
+                <div class="user-grid-media" data-lightbox-src="assets/images/user_panel/Service%20type%20Pod%20+%20GPUaaS%20(Containerized).png" data-caption="18. Create a ready-made setup — A long setup made manageable with clear sections and simple Yes/No choices.">
+                  <img src="assets/images/user_panel/Service%20type%20Pod%20+%20GPUaaS%20(Containerized).png" alt="Hosted.ai Customer User Panel - Create a ready-made setup" loading="lazy" />
+                  <div class="user-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="user-grid-body">
+                  <h3 class="user-grid-title"><span class="user-title-num">18.</span> Create a ready-made setup</h3>
+                  <p class="user-grid-desc">
+                    A long setup made manageable with clear sections and simple Yes/No choices.
+                  </p>
+                </div>
+              </div>
+
+              <!-- 19. All ready-made setups -->
+              <div class="user-grid-card">
+                <div class="user-grid-media" data-lightbox-src="assets/images/user_panel/Services.png" data-caption="19. All ready-made setups — Every ready-made setup at a glance, each with one on/off switch.">
+                  <img src="assets/images/user_panel/Services.png" alt="Hosted.ai Customer User Panel - All ready-made setups" loading="lazy" />
+                  <div class="user-grid-zoom-hint" aria-hidden="true" title="Click to view full screen">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </div>
+                </div>
+                <div class="user-grid-body">
+                  <h3 class="user-grid-title"><span class="user-title-num">19.</span> All ready-made setups</h3>
+                  <p class="user-grid-desc">
+                    Every ready-made setup at a glance, each with one on/off switch.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Section 05: Impact & Outcomes -->
+          <article id="impact" class="story-section-block">
+            <div class="story-section-kicker">05 / IMPACT &amp; OUTCOMES</div>
+            <h2 class="story-section-title">From idle machines to a fast-growing business</h2>
+            <div class="story-section-prose">
+              <p>
+                hosted.ai launched publicly in 2025. The Admin and User panels are where its customers manage their machines and where their buyers rent computing power, so the product had to be clear enough to sell. Since then the company has raised funding from major investors and is forecasting hundreds of millions in revenue.
+              </p>
+              <p>
+                Sharing a machine between customers means far more of its time gets paid for. The screens we designed are where that happens: operators package machines into pools, and customers rent a slice of them in a few clicks.
+              </p>
+            </div>
+            <!-- 4-Column Impact Metrics Bar -->
+            <div class="impact-metrics-card">
+              <div class="impact-metrics-grid">
+                
+                <!-- 1. Seed Funding -->
+                <div class="impact-metric-col">
+                  <span class="impact-metric-kicker">SEED FUNDING</span>
+                  <div class="impact-metric-value">$19M</div>
+                  <p class="impact-metric-desc">seed funding raised in March 2026, led by Creandum</p>
+                </div>
+
+                <!-- 2. 2026 Revenue -->
+                <div class="impact-metric-col">
+                  <span class="impact-metric-kicker">2026 REVENUE</span>
+                  <div class="impact-metric-value">$250–350M</div>
+                  <p class="impact-metric-desc">revenue hosted.ai expects from its GPU marketplace in 2026</p>
+                </div>
+
+                <!-- 3. Sales Pipeline -->
+                <div class="impact-metric-col">
+                  <span class="impact-metric-kicker">SALES PIPELINE</span>
+                  <div class="impact-metric-value">$500M+</div>
+                  <p class="impact-metric-desc">in sales pipeline</p>
+                </div>
+
+                <!-- 4. GPU Efficiency -->
+                <div class="impact-metric-col">
+                  <span class="impact-metric-kicker">GPU EFFICIENCY</span>
+                  <div class="impact-metric-value">Up to 5×</div>
+                  <p class="impact-metric-desc">more use from each GPU, compared with renting one machine per customer</p>
+                </div>
+
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Project Bottom Navigation Bar -->
+      <nav class="project-bottom-nav" aria-label="Project pagination">
+        <a href="index.html#work" class="project-nav-btn">
+          <span>← Back to all work</span>
+        </a>
+        <span class="project-nav-btn is-disabled" title="Project 02 is currently under construction">
+          <span>Next project coming soon</span>
+        </span>
+      </nav>
+
+    </main>
+
+    <!-- Image Lightbox Modal -->
+    <div id="imageLightbox" class="image-lightbox" role="dialog" aria-modal="true" aria-hidden="true" tabindex="-1">
+      <div class="lightbox-dialog">
+        <button type="button" class="lightbox-close-btn" id="lightboxCloseBtn" aria-label="Close image preview">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+        <img src="" alt="" class="lightbox-img" id="lightboxImg" />
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+      </div>
+    </div>
+
+    <!-- Footer Bar -->
+    <footer class="footer-section">
+      <div class="footer-container">
+        <div class="footer-bottom-bar">
+          <p class="footer-credit">I built it using Antigravity.</p>
+          <button type="button" class="btn-back-to-top" id="backToTopBtn" aria-label="Back to top">
+            <span>Back to top</span>
+            <svg class="top-arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 19V5M5 12l7-7 7 7"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" width="100%" height="100%">
+  <defs>
+    <filter id="impShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000" flood-opacity="0.15" />
+    </filter>
+  </defs>
+
+  <rect x="20" y="20" width="1060" height="600" rx="20" fill="#0B132B" stroke="#1E293B" stroke-width="2" filter="url(#impShadow)" />
+
+  <!-- Header -->
+  <circle cx="52" cy="52" r="6" fill="#EF4444" />
+  <circle cx="72" cy="52" r="6" fill="#F59E0B" />
+  <circle cx="92" cy="52" r="6" fill="#10B981" />
+  <text x="120" y="57" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="700" fill="#94A3B8">BUSINESS IMPACT &amp; MEASURABLE OUTCOMES · POST-LAUNCH TELEMETRY</text>
+
+  <line x1="20" y1="80" x2="1080" y2="80" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Top Metrics Row -->
+  <g transform="translate(60, 110)">
+    <!-- KPI 1 -->
+    <rect x="0" y="0" width="300" height="150" rx="14" fill="#1E293B" stroke="#10B981" stroke-width="1.8" />
+    <rect x="18" y="18" width="36" height="36" rx="8" fill="#065F46" />
+    <text x="36" y="42" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="800" fill="#34D399" text-anchor="middle">↑</text>
+    <text x="66" y="40" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#94A3B8">FLEET EFFICIENCY</text>
+    <text x="18" y="98" font-family="'Bricolage Grotesque', sans-serif" font-size="44" font-weight="800" fill="#FFFFFF">94.8%</text>
+    <text x="18" y="128" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" fill="#34D399">+38% from 55% bare-metal baseline</text>
+
+    <!-- KPI 2 -->
+    <rect x="340" y="0" width="300" height="150" rx="14" fill="#1E293B" stroke="#3B82F6" stroke-width="1.8" />
+    <rect x="358" y="18" width="36" height="36" rx="8" fill="#1E3A8A" />
+    <text x="376" y="42" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="800" fill="#60A5FA" text-anchor="middle">⚡</text>
+    <text x="406" y="40" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#94A3B8">DEPLOY SPEED</text>
+    <text x="358" y="98" font-family="'Bricolage Grotesque', sans-serif" font-size="44" font-weight="800" fill="#FFFFFF">&lt; 30s</text>
+    <text x="358" y="128" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" fill="#60A5FA">75% faster than manual SSH setup</text>
+
+    <!-- KPI 3 -->
+    <rect x="680" y="0" width="300" height="150" rx="14" fill="#1E293B" stroke="#F59E0B" stroke-width="1.8" />
+    <rect x="698" y="18" width="36" height="36" rx="8" fill="#78350F" />
+    <text x="716" y="42" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="800" fill="#FBBF24" text-anchor="middle">$</text>
+    <text x="746" y="40" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#94A3B8">OPERATOR REVENUE</text>
+    <text x="698" y="98" font-family="'Bricolage Grotesque', sans-serif" font-size="44" font-weight="800" fill="#FFFFFF">100%</text>
+    <text x="698" y="128" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" fill="#FBBF24">Automated per-minute billing flow</text>
+  </g>
+
+  <!-- Impact Breakdown Chart / Grid -->
+  <g transform="translate(60, 285)">
+    <rect x="0" y="0" width="980" height="290" rx="14" fill="#1E293B" stroke="#334155" />
+    <text x="24" y="34" font-family="'Bricolage Grotesque', sans-serif" font-size="18" font-weight="750" fill="#F8FAFC">Dual Product Ecosystem Transformation</text>
+
+    <!-- Column 1: Operators (Admin Console) -->
+    <g transform="translate(24, 60)">
+      <rect x="0" y="0" width="450" height="206" rx="10" fill="#0F172A" stroke="#2563EB" stroke-width="1.2" />
+      <text x="20" y="30" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="750" fill="#60A5FA">Operator Admin Console · Providers &amp; Telcos</text>
+      <text x="20" y="66" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#E2E8F0" line-height="1.6">• Turned depreciating idle metal into daily liquid revenue</text>
+      <text x="20" y="112" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#E2E8F0" line-height="1.6">• Zero custom software needed; plug-and-play cluster slicing</text>
+      <text x="20" y="158" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#E2E8F0" line-height="1.6">• Strict hardware-level MIG isolation guaranteed compliance</text>
+    </g>
+
+    <!-- Column 2: Developers (User Panel) -->
+    <g transform="translate(506, 60)">
+      <rect x="0" y="0" width="450" height="206" rx="10" fill="#0F172A" stroke="#10B981" stroke-width="1.2" />
+      <text x="20" y="30" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="750" fill="#34D399">Customer User Panel · AI Engineers &amp; Startups</text>
+      <text x="20" y="66" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#E2E8F0" line-height="1.6">• Instant access to H100s without annual contracts</text>
+      <text x="20" y="112" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#E2E8F0" line-height="1.6">• Pay $0.042/min only while models are running</text>
+      <text x="20" y="158" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#E2E8F0" line-height="1.6">• Pre-built vLLM and PyTorch stacks boot in 30 seconds</text>
+    </g>
+  </g>
+</svg>

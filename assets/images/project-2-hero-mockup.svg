@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="100%">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#000000" flood-opacity="0.14" />
+    </filter>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f8fafc" />
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EC4899" />
+      <stop offset="100%" stop-color="#EC4899dd" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base Canvas / Mockup Frame -->
+  <rect x="24" y="24" width="1152" height="672" rx="24" fill="url(#cardGrad)" stroke="#e2e8f0" stroke-width="2" filter="url(#shadow)"/>
+
+  <!-- Browser/App Header Bar -->
+  <rect x="24" y="24" width="1152" height="64" rx="24" fill="#ffffff" />
+  <rect x="24" y="60" width="1152" height="28" fill="#ffffff" />
+  <line x1="24" y1="88" x2="1176" y2="88" stroke="#e2e8f0" stroke-width="1.5" />
+
+  <!-- Window Dots -->
+  <circle cx="58" cy="56" r="6.5" fill="#f87171" />
+  <circle cx="78" cy="56" r="6.5" fill="#fbbf24" />
+  <circle cx="98" cy="56" r="6.5" fill="#34d399" />
+
+  <!-- Address / Search Bar -->
+  <rect x="130" y="42" width="940" height="28" rx="8" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1" />
+  <text x="146" y="61" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="500" fill="#64748b">https://app.portfolio.internal/making-icons-searchable-plugin</text>
+
+  <!-- Main Mockup Area -->
+  <!-- Subtle Sidebar Wireframe -->
+  <rect x="48" y="112" width="220" height="560" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5" />
+  <rect x="68" y="136" width="120" height="14" rx="4" fill="#EC4899" opacity="0.8" />
+  <rect x="68" y="170" width="160" height="10" rx="3" fill="#cbd5e1" opacity="0.6" />
+  <rect x="68" y="194" width="140" height="10" rx="3" fill="#cbd5e1" opacity="0.6" />
+  <rect x="68" y="218" width="150" height="10" rx="3" fill="#cbd5e1" opacity="0.6" />
+  <rect x="68" y="242" width="110" height="10" rx="3" fill="#cbd5e1" opacity="0.6" />
+  <rect x="68" y="278" width="140" height="10" rx="3" fill="#cbd5e1" opacity="0.4" />
+  <rect x="68" y="302" width="125" height="10" rx="3" fill="#cbd5e1" opacity="0.4" />
+
+  <!-- Main Content Dashboard Wireframe -->
+  <rect x="290" y="112" width="862" height="90" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+  <rect x="316" y="136" width="200" height="16" rx="4" fill="#0f172a" opacity="0.85" />
+  <rect x="316" y="162" width="340" height="12" rx="4" fill="#64748b" opacity="0.6" />
+  <rect x="1020" y="136" width="100" height="36" rx="10" fill="#EC4899" />
+  <text x="1070" y="159" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">Action</text>
+
+  <!-- Metric Cards Row -->
+  <rect x="290" y="222" width="260" height="110" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+  <circle cx="325" cy="256" r="16" fill="#EC4899" opacity="0.15" />
+  <rect x="355" y="248" width="90" height="11" rx="3" fill="#94a3b8" />
+  <rect x="316" y="286" width="140" height="22" rx="4" fill="#0f172a" opacity="0.9" />
+
+  <rect x="570" y="222" width="260" height="110" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+  <circle cx="605" cy="256" r="16" fill="#10b981" opacity="0.15" />
+  <rect x="635" y="248" width="90" height="11" rx="3" fill="#94a3b8" />
+  <rect x="596" y="286" width="140" height="22" rx="4" fill="#0f172a" opacity="0.9" />
+
+  <rect x="850" y="222" width="302" height="110" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+  <circle cx="885" cy="256" r="16" fill="#f59e0b" opacity="0.15" />
+  <rect x="915" y="248" width="90" height="11" rx="3" fill="#94a3b8" />
+  <rect x="876" y="286" width="140" height="22" rx="4" fill="#0f172a" opacity="0.9" />
+
+  <!-- Center Placeholder Overlay Card -->
+  <rect x="320" y="310" width="560" height="170" rx="20" fill="#ffffff" stroke="#EC4899" stroke-width="2.5" stroke-dasharray="8 6" filter="url(#shadow)" />
+  
+  <text x="600" y="368" font-family="'Bricolage Grotesque', sans-serif" font-size="22" font-weight="750" fill="#0f172a" text-anchor="middle">Making Icons Searchable Plugin — UI Placeholder</text>
+  <text x="600" y="398" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="500" fill="#64748b" text-anchor="middle">Recommended size: 1200 x 750px (PNG or JPG)</text>
+  <text x="600" y="428" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="500" fill="#EC4899" text-anchor="middle">Tip: Replace this image file anytime in /assets/images/</text>
+</svg>

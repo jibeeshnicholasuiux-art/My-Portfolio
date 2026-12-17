@@ -1,0 +1,12 @@
+{
+  "name": "jibeesh-portfolio",
+  "version": "1.0.0",
+  "description": "Jibeesh Nicholas - Product Designer Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "start": "node -e 'const http=require(\"http\"),fs=require(\"fs\"),path=require(\"path\");const server=http.createServer((req,res)=>{let cleanUrl=decodeURIComponent(req.url.split(\"?\")[0]);let filePath=path.join(__dirname,cleanUrl===\"/\"?\"index.html\":cleanUrl);let ext=path.extname(filePath);let mimes={\".html\":\"text/html\",\".css\":\"text/css\",\".js\":\"text/javascript\",\".png\":\"image/png\",\".jpg\":\"image/jpeg\",\".svg\":\"image/svg+xml\",\".pdf\":\"application/pdf\",\".ico\":\"image/x-icon\"};fs.readFile(filePath,(err,content)=>{if(err){res.writeHead(404);res.end(\"Not found\");}else{res.writeHead(200,{\"Content-Type\":mimes[ext]||\"text/plain\"});res.end(content);}});});server.listen(3000,()=>console.log(\"Portfolio running at http://localhost:3000\"));'"
+  },
+  "keywords": ["portfolio", "product-designer", "design"],
+  "author": "Jibeesh Nicholas",
+  "license": "MIT"
+}

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jibeesh Nicholas — Product Designer</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/avatar.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png" />
+
+  <!-- Google Fonts: Bricolage Grotesque, Caveat, Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Caveat:wght@400..700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Dotted Notebook Background Container -->
+  <div class="site-wrapper">
+    
+    <!-- Top Navigation Bar -->
+    <header class="navbar-wrapper">
+      <nav class="navbar" aria-label="Main Navigation">
+        <!-- Left Nav Links / Tabs -->
+        <div class="nav-pills-container" role="tablist">
+          <button class="nav-pill active" role="tab" aria-selected="true" data-tab="work">Work</button>
+          <button class="nav-pill" role="tab" aria-selected="false" data-tab="about">About</button>
+        </div>
+
+        <!-- Right Action Button: Let's talk -->
+        <div class="nav-action">
+          <a href="#contact" class="btn-talk" id="letsTalkBtn">
+            <span>Let's talk</span>
+            <svg class="arrow-icon" width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M2.5 10.5L10.5 2.5M10.5 2.5H4.5M10.5 2.5V8.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="home" class="hero-section">
+      <div class="hero-container">
+        
+        <!-- Left Hero Column: Bio & Intro -->
+        <div class="hero-left">
+          
+          <!-- Handwritten Greeting & Role Eyebrow -->
+          <div class="handwritten-intro">
+            <div class="intro-line">
+              <span class="script-text">Hi, I'm Jibeesh Nicholas 👋</span>
+            </div>
+            <div class="intro-line">
+              <span class="role-highlight">
+                <span class="highlight-bg" aria-hidden="true"></span>
+                <span class="script-text role-text">Product Designer</span>
+              </span>
+              <span class="script-text">at</span>
+              <span class="company-logo-wrapper" title="Codewave Technologies">
+                <img src="assets/images/codewave-logo-black.png" alt="Codewave" class="codewave-logo" />
+              </span>
+            </div>
+          </div>
+
+          <!-- Bold Hero Headline -->
+          <h1 class="hero-headline">
+            Making complex products feel simple.
+          </h1>
+
+          <!-- Hero Description -->
+          <div class="hero-description-group">
+            <p class="hero-description">
+              I'm a Product Designer with 5+ years of experience designing enterprise platforms, AI infrastructure, and digital products. I turn complex workflows into intuitive experiences, from research and interaction design to scalable design systems and functional prototypes.
+            </p>
+          </div>
+
+          <!-- Primary & Secondary CTA Buttons -->
+          <div class="hero-actions">
+            <a href="#work" class="btn-explore" id="exploreWorkBtn">
+              <span>Explore my work</span>
+            </a>
+            <a href="assets/resume/JIBEESH_NICHOLAS_LATEST.pdf" target="_blank" rel="noopener noreferrer" class="btn-hero-secondary" id="heroResumeBtn">
+              <span>View resume</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Hero Column: Illustration & Easter Egg -->
+        <div class="hero-right">
+          <div class="cloud-showcase" id="cloudShowcase">
+            <!-- Floating Creature Container -->
+            <div class="creature-wrapper" id="creatureWrapper">
+              <img src="assets/images/hero-portrait.jpg" alt="Jibeesh Nicholas Portrait" class="cloud-creature" id="cloudCreature" />
+              <!-- Interactive speech bubble (appears on interaction) -->
+              <div class="speech-bubble" id="speechBubble" aria-live="polite"></div>
+            </div>
+
+            <!-- "Feed me code" Interactive Pill Button -->
+            <button class="btn-feed-code" id="feedCodeBtn" type="button" aria-label="Feed the cloud creature some code snippets">
+              <span>Feed me code</span>
+            </button>
+
+            <!-- Cute subcaption below button -->
+            <p class="feed-subtext">
+              Turning thoughts into something<br />
+              new with code.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Work Section -->
+    <section id="work" class="work-section">
+      <div class="work-container">
+        <h2 class="section-title">Work</h2>
+
+        <div class="projects-grid">
+
+          <!-- Project Card 01 -->
+          <article class="project-card">
+            <a href="project-1.html" class="project-card-link" aria-label="View Hosted.ai case study">
+              <!-- Thumbnail Wrapper (Replace image with your own project thumbnail anytime) -->
+              <div class="project-thumb-container thumb-blue">
+                <img src="assets/images/project-1-thumb.png" alt="Hosted.ai Project Thumbnail" class="project-thumb-img" />
+                <div class="card-arrow-btn" aria-hidden="true">
+                  <svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2.5 10.5L10.5 2.5M10.5 2.5H4.5M10.5 2.5V8.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+              </div>
+              <div class="project-meta-row">
+                <span class="project-tag">PROJECT</span>
+                <span class="project-number">01</span>
+              </div>
+              <h3 class="project-title">Making spare GPU capacity<br />something people can buy</h3>
+              <p class="project-description">
+                Hosted.ai enables cloud providers to virtualize and monetize GPUs by the minute. We designed the two core products: the Operator Admin Console and Customer User Panel.
+              </p>
+            </a>
+          </article>
+
+          <!-- Project Card 02 (Under Construction) -->
+          <article class="project-card project-card-soon">
+            <div class="project-card-link is-disabled" role="region" aria-label="InterSystems (Currently under construction)">
+              <!-- Thumbnail Wrapper -->
+              <div class="project-thumb-container thumb-teal">
+                <img src="assets/images/project-2-thumb.png?v=2" alt="InterSystems - Project 02 under construction" class="project-thumb-img" />
+                <span class="project-status-badge">
+                  <span class="badge-dot" aria-hidden="true"></span>
+                  Under Construction
+                </span>
+              </div>
+              <div class="project-meta-row">
+                <span class="project-tag">PROJECT</span>
+                <span class="project-number">02</span>
+              </div>
+              <h3 class="project-title">InterSystems</h3>
+              <p class="project-description">
+                An AI powered Figma plugin that makes 5,000+ icons searchable.
+              </p>
+            </div>
+          </article>
+
+          <!-- Project Card 03 (Under Construction) -->
+          <article class="project-card project-card-soon">
+            <div class="project-card-link is-disabled" role="region" aria-label="Montra Electric (Currently under construction)">
+              <!-- Thumbnail Wrapper -->
+              <div class="project-thumb-container thumb-charcoal">
+                <img src="assets/images/project-3-thumb.png?v=2" alt="Montra Electric - Project 03 under construction" class="project-thumb-img" />
+                <span class="project-status-badge">
+                  <span class="badge-dot" aria-hidden="true"></span>
+                  Under Construction
+                </span>
+              </div>
+              <div class="project-meta-row">
+                <span class="project-tag">PROJECT</span>
+                <span class="project-number">03</span>
+              </div>
+              <h3 class="project-title">1M Telematics App</h3>
+              <p class="project-description">
+              1M Telematics App is a connected fleet management and vehicle monitoring platform for Montra Electric commercial vehicles—such as EViator and TruEV—used by fleet managers and owners to oversee daily operations.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="about-container">
+        
+        <!-- Left Column: Portrait with Yellow Scalloped Flower Badge & Rotating Text Ring -->
+        <div class="about-visual">
+          <div class="about-badge-wrapper">
+            <!-- Warm Yellow Scalloped Badge Background matching portrait shape -->
+            <svg class="about-badge-bg" viewBox="0 0 380 460" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M 223.8,47.5 A 44.0,44.0 0 0,1 291.5,47.5 A 42.3,42.3 0 0,1 337.5,93.5 A 44.4,44.4 0 0,1 337.5,161.8 A 44.4,44.4 0 0,1 337.5,230.0 A 44.4,44.4 0 0,1 337.5,298.2 A 44.4,44.4 0 0,1 337.5,366.5 A 42.3,42.3 0 0,1 291.5,412.5 A 44.0,44.0 0 0,1 223.8,412.5 A 44.0,44.0 0 0,1 156.2,412.5 A 44.0,44.0 0 0,1 88.5,412.5 A 42.3,42.3 0 0,1 42.5,366.5 A 44.4,44.4 0 0,1 42.5,298.2 A 44.4,44.4 0 0,1 42.5,230.0 A 44.4,44.4 0 0,1 42.5,161.8 A 44.4,44.4 0 0,1 42.5,93.5 A 42.3,42.3 0 0,1 88.5,47.5 A 44.0,44.0 0 0,1 156.2,47.5 A 44.0,44.0 0 0,1 223.8,47.5 Z" fill="#F7B828"/>
+            </svg>
+
+            <!-- Text Ring crawling around the badge perimeter -->
+            <svg class="about-text-ring" viewBox="0 0 380 460" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <path id="badgeTextRect" d="M 88.5,49.5 H 291.5 A 44.0,44.0 0 0,1 335.5,93.5 V 366.5 A 44.0,44.0 0 0,1 291.5,410.5 H 88.5 A 44.0,44.0 0 0,1 44.5,366.5 V 93.5 A 44.0,44.0 0 0,1 88.5,49.5 Z" />
+              </defs>
+              <text class="ring-text">
+                <textPath id="aboutTextPath" href="#badgeTextRect" startOffset="0%">
+                  Wake-up • Eat • Design • Football • Sleep • Repeat • Wake-up • Eat • Design • Football • Sleep • Repeat • Wake-up • Eat • Design • Football • Sleep • Repeat • Wake-up • Eat • Design • Football • Sleep • Repeat • Wake-up • Eat • Design • Football • Sleep • Repeat •
+                  <animate attributeName="startOffset" from="0%" to="100%" dur="28s" repeatCount="indefinite" />
+                </textPath>
+              </text>
+            </svg>
+
+            <!-- Portrait Photo -->
+            <img src="assets/images/about-portrait.jpg" alt="Jibeesh Nicholas - About Portrait" class="about-portrait-img" />
+          </div>
+        </div>
+
+        <!-- Right Column: Story & Bio -->
+        <div class="about-content">
+          <h2 class="about-title">
+            A little<br />
+            about me.
+          </h2>
+
+          <p class="about-text">
+            I'm Jibeesh, a <strong>Product Designer at Codewave</strong>, originally from Kanyakumari, Tamil Nadu. I hold a BA in History, 
+            but my curiosity and passion for creativity led me into the world of design. Over time, I’ve explored Graphic Design, Illustration, 
+            and Storytelling, which continue to shape how I see the world, approach problems, and create meaningful digital experiences.
+          </p>
+
+          <p class="about-text">
+            Beyond design, I’m a big football fan. <strong>Messi is my GOAT! 🐐</strong>. I love playing football whenever I get the chance. 
+            When I’m not working or on the football field, you’ll probably find me spending time with my dad, heading out for a fishing trip, 
+            or simply enjoying the little things in life.
+          </p>
+
+          <div class="about-actions">
+            <a href="assets/resume/JIBEESH_NICHOLAS_LATEST.pdf" target="_blank" rel="noopener noreferrer" class="btn-resume" id="resumeBtn">
+              <span>Resume</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Footer / Contact Section -->
+    <footer id="contact" class="footer-section">
+      <div class="footer-container">
+        <!-- Main Footer Headline -->
+        <h2 class="footer-headline">
+          Let's make<br />
+          something matter.
+        </h2>
+
+        <!-- Social / Contact Pills -->
+        <div class="footer-pills">
+          <!-- Email Pill -->
+          <a href="mailto:jibeeshnicholas.uiux@gmail.com" class="footer-pill pill-email" aria-label="Send email to Jibeesh Nicholas">
+            <svg class="pill-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <span>Email</span>
+          </a>
+
+          <!-- LinkedIn Pill -->
+          <a href="https://www.linkedin.com/in/jibeesh-nicholas-b17803217/" target="_blank" rel="noopener noreferrer" class="footer-pill pill-linkedin" aria-label="Visit Jibeesh Nicholas on LinkedIn">
+            <svg class="pill-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.6 1.6 0 0 0 1.6-1.6c0-.88-.72-1.6-1.6-1.6a1.6 1.6 0 0 0-1.6 1.6c0 .88.72 1.6 1.6 1.6m1.4 9.74v-8.37H5.06v8.37h2.8z"></path>
+            </svg>
+            <span>LinkedIn</span>
+          </a>
+
+          <!-- Behance Pill -->
+          <a href="https://www.behance.net/jibeeshnicholas" target="_blank" rel="noopener noreferrer" class="footer-pill pill-behance" aria-label="Visit Jibeesh Nicholas on Behance">
+            <svg class="pill-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M22 7h-7v-2h7v2zm1.726 10c-.442 1.297-2.029 3-5.171 3-3.455 0-5.555-2.26-5.555-5.69 0-3.325 2.188-5.31 5.093-5.31 3.518 0 4.887 2.457 4.544 5.485h-6.953c.09 1.488 1.096 2.505 2.659 2.505 1.439 0 2.21-.611 2.548-1.49h2.835zm-2.883-4.148c-.086-1.127-.791-1.922-2.078-1.922-1.284 0-1.996.795-2.122 1.922h4.2zm-12.843 4.148h-4v-14h4.86c2.825 0 4.14 1.157 4.14 3.01 0 1.258-.698 2.28-1.942 2.697 1.637.382 2.442 1.549 2.442 3.193 0 2.378-1.782 5.1-5.5 5.1zm-4-8.852h2.247c1.378 0 2.053-.615 2.053-1.638 0-1.042-.697-1.61-2.053-1.61h-2.247v3.248zm0 5.604h2.464c1.479 0 2.247-.698 2.247-1.859 0-1.141-.746-1.745-2.247-1.745h-2.464v3.604z"></path>
+            </svg>
+            <span>Behance</span>
+          </a>
+        </div>
+
+        <!-- Footer Bottom Bar -->
+        <div class="footer-bottom-bar">
+          <p class="footer-credit">I built it using Antigravity.</p>
+          <button type="button" class="btn-back-to-top" id="backToTopBtn" aria-label="Back to top">
+            <span>Back to top</span>
+            <svg class="top-arrow-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 19V5M5 12l7-7 7 7"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,528 @@
+<title>Hosted AI Case Study</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: brand-blue hero band, then a 1100px reading column; screenshots sit wider than the text measure. */
+:root{
+  --brand:#3361FF;        /* hosted.ai blue, from the Figma cover */
+  --brand-ink:#1F45D6;
+  --on-brand:#FFFFFF;
+  --ink:#0E1430;
+  --muted:#586079;
+  --bg:#F5F6FA;
+  --surface:#FFFFFF;
+  --line:#E1E4EE;
+  --tint:#EAEFFF;
+  --ok:#1E8E4E; --warn:#B7791F; --bad:#C53030;
+  --shadow:0 1px 2px rgba(14,20,48,.06),0 12px 32px -12px rgba(14,20,48,.18);
+  --f-display:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --f-body:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --brand:#3361FF; --brand-ink:#8EA6FF; --on-brand:#FFFFFF;
+    --ink:#E7EAF5; --muted:#9AA2BC; --bg:#0A0D18; --surface:#121729; --line:#232A42; --tint:#18203D;
+    --ok:#4ADE80; --warn:#F6C453; --bad:#F87171;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 16px 40px -16px rgba(0,0,0,.7);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --brand:#3361FF; --brand-ink:#8EA6FF; --on-brand:#FFFFFF;
+  --ink:#E7EAF5; --muted:#9AA2BC; --bg:#0A0D18; --surface:#121729; --line:#232A42; --tint:#18203D;
+  --ok:#4ADE80; --warn:#F6C453; --bad:#F87171;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 16px 40px -16px rgba(0,0,0,.7);
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1100px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);font-stretch:112%;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4.2vw,46px);font-weight:750}
+h3{font-size:22px;font-weight:700;letter-spacing:-.01em;font-stretch:105%}
+p{margin:0}
+.lede{font-size:clamp(18px,2vw,21px);color:var(--muted);max-width:62ch}
+.prose{max-width:66ch;display:grid;gap:16px}
+.label{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-ink)}
+:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+
+/* Hero */
+.hero{background:var(--brand);color:var(--on-brand);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 56px);padding-bottom:180px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1.4px);background-size:22px 22px;mask-image:linear-gradient(180deg,transparent,#000 60%);-webkit-mask-image:linear-gradient(180deg,transparent,#000 60%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;gap:28px}
+.hero .label{color:rgba(255,255,255,.82)}
+.hero h1{font-size:clamp(40px,7vw,80px);font-weight:800;font-stretch:118%;max-width:16ch}
+.hero .lede{color:rgba(255,255,255,.9);max-width:60ch}
+.brandmark{font-family:var(--f-display);font-stretch:125%;font-weight:600;letter-spacing:.32em;font-size:15px;color:#fff;opacity:.95}
+.meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.22);border-radius:14px;overflow:hidden;margin:8px 0 0}
+.meta div{background:var(--brand);padding:14px 18px;min-width:0}
+.meta dt{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.meta dd{margin:4px 0 0;font-weight:600;font-size:15px;line-height:1.4}
+.hero-shot{margin-top:-150px;position:relative;z-index:2}
+
+/* Figures */
+figure{margin:0;display:grid;gap:12px;min-width:0}
+.shot{background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.shot img{display:block;width:100%;height:auto}
+.shot.tall{max-height:760px;overflow:hidden;position:relative}
+.shot.tall::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(180deg,transparent,var(--surface))}
+figcaption{font-size:15px;color:var(--muted);line-height:1.55}
+figcaption b{color:var(--ink);font-weight:650}
+
+section{padding-block:96px}
+section + section{border-top:1px solid var(--line)}
+.head{display:grid;gap:16px;margin-bottom:40px}
+
+/* Explainer */
+.explain{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:start}
+.analogy{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px;display:grid;gap:20px}
+.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.compare div{border-radius:12px;padding:16px;display:grid;gap:10px;background:var(--tint)}
+.compare div.after{background:var(--brand);color:var(--on-brand)}
+.compare .t{font-weight:700;font-size:15px}
+.compare p{font-size:14.5px;line-height:1.5}
+.seats{display:grid;grid-template-columns:repeat(8,1fr);gap:4px}
+.seats i{display:block;aspect-ratio:1;border-radius:3px;background:var(--line)}
+.seats i.on{background:var(--muted)}
+.after .seats i{background:rgba(255,255,255,.3)}
+.after .seats i.on{background:#fff}
+
+/* Problem */
+.problems{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pb{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px;display:grid;gap:10px;align-content:start}
+.pb .who{font-family:var(--f-mono);font-size:12px;color:var(--muted);letter-spacing:.04em}
+.pb p{color:var(--muted);font-size:16px}
+.statement{margin-top:40px;padding:28px 32px;border-radius:16px;background:var(--tint);font-family:var(--f-display);font-stretch:108%;font-weight:650;font-size:clamp(20px,2.4vw,26px);line-height:1.3;letter-spacing:-.01em;text-wrap:balance}
+.statement span{display:block;font-family:var(--f-mono);font-size:12px;font-weight:400;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-ink);margin-bottom:10px}
+
+/* Solution */
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.side{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px;display:grid;gap:10px;align-content:start}
+.side a{font-weight:600;color:var(--brand-ink);text-decoration:none}
+.side a:hover{text-decoration:underline}
+.side p{color:var(--muted);font-size:16px}
+.part{display:grid;gap:56px}
+.part-head{display:grid;gap:14px;max-width:70ch}
+.feature{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:40px;align-items:center}
+.feature.flip .text{order:2}
+.feature .text{display:grid;gap:12px}
+.feature .text p{color:var(--muted)}
+.feature .q{font-family:var(--f-mono);font-size:12.5px;color:var(--brand-ink);letter-spacing:.02em}
+.brief{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.brief > div{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;display:grid;gap:12px;align-content:start}
+.brief h3{font-size:19px}
+.brief p{color:var(--muted);font-size:15.5px}
+.brief ul{margin:0;padding-left:18px;display:grid;gap:8px;font-size:15.5px}
+.brief ul li::marker{color:var(--brand)}
+.brief .solved{background:var(--tint);border-color:transparent}
+.goal{font-family:var(--f-display);font-stretch:108%;font-weight:650;font-size:clamp(19px,2.2vw,24px);line-height:1.35;letter-spacing:-.01em;max-width:52ch;text-wrap:balance}
+.goal span{display:block;font-family:var(--f-mono);font-size:12px;font-weight:400;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-ink);margin-bottom:8px}
+@media (max-width:900px){.brief{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:13px;font-weight:600;padding:4px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.chip.ok{color:var(--ok)} .chip.warn{color:var(--warn)} .chip.bad{color:var(--bad)}
+
+/* Impact */
+.impact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px;display:grid;gap:12px;align-content:start}
+.card ul{margin:0;padding-left:18px;display:grid;gap:8px;font-size:16px}
+.card ul li::marker{color:var(--brand)}
+.bigrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;align-items:center;margin-bottom:40px}
+.bars{display:grid;gap:14px}
+.bar{display:grid;gap:6px}
+.bar .top{display:flex;justify-content:space-between;gap:12px;font-size:15px;font-variant-numeric:tabular-nums}
+.bar .top span:last-child{font-family:var(--f-mono);font-weight:500}
+.track{height:14px;border-radius:7px;background:var(--tint);overflow:hidden}
+.fill{height:100%;border-radius:7px;background:var(--muted)}
+.fill.b{background:var(--brand)}
+.src{font-size:13px;color:var(--muted);line-height:1.5}
+.numbers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:20px}
+.numbers.four{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:0}
+@media (max-width:900px){.numbers.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.numbers.four{grid-template-columns:1fr}}
+.src a{color:var(--brand-ink)}
+.num{background:var(--surface);padding:24px 22px;display:grid;gap:6px;align-content:start}
+.num strong{font-family:var(--f-display);font-stretch:112%;font-size:42px;font-weight:750;line-height:1;font-variant-numeric:tabular-nums;color:var(--brand-ink)}
+.num span{color:var(--muted);font-size:15px;line-height:1.45}
+
+.learn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.learn div{display:grid;gap:8px;align-content:start;border-top:3px solid var(--brand);padding-top:18px}
+.learn p{color:var(--muted);font-size:16px}
+
+footer{padding-block:48px 72px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+@media (max-width:900px){
+  .meta{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .explain,.feature,.bigrow{grid-template-columns:1fr;gap:24px}
+  .feature.flip .text{order:0}
+  .problems,.impact,.learn,.two{grid-template-columns:1fr}
+  section{padding-block:64px}
+  .hero{padding-bottom:120px}
+  .hero-shot{margin-top:-96px}
+}
+@media (max-width:480px){
+  body{font-size:16px}
+  .meta,.numbers,.compare{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:no-preference){
+  .hero h1,.hero .lede{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+  .hero .lede{animation-delay:.08s}
+  @keyframes rise{from{transform:translateY(10px)}to{transform:none}}
+}
+</style>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brandmark">HOSTEDAI</div>
+    <span class="label">UX case study · Web app</span>
+    <h1>Helping companies rent out AI computing power, piece by piece</h1>
+    <p class="lede">hosted.ai helps companies that own expensive AI computers share them among many customers instead of renting each machine to just one. We designed the two apps that make this work: an Admin panel for the company that owns the machines, and a User panel for the customers who rent them.</p>
+    <dl class="meta">
+      <div><dt>Client</dt><dd>hosted.ai</dd></div>
+      <div><dt>Industry</dt><dd>AI cloud computing</dd></div>
+      <div><dt>What we designed</dt><dd>Admin panel · User panel</dd></div>
+      <div><dt>Platform</dt><dd>Web (desktop)</dd></div>
+    </dl>
+  </div>
+</header>
+
+<div class="wrap hero-shot">
+  <figure>
+    <div class="shot"><img src="shots/01-team-overview.png" alt="hosted.ai User panel home screen showing a customer team, how much of its limits it has used, and its status" width="1440" height="800"></div>
+    <figcaption><b>User panel home.</b> A customer's team, how much it has used, and whether everything is running smoothly.</figcaption>
+  </figure>
+</div>
+
+<main>
+
+<section id="context">
+  <div class="wrap explain">
+    <div class="prose">
+      <span class="label">Background</span>
+      <h2>What hosted.ai does</h2>
+      <p>AI tools like chatbots and image generators run on very powerful, very expensive computer chips called <strong>GPUs</strong>. Most businesses don't buy them. They rent them from companies that own large numbers of them.</p>
+      <p>The usual way to rent them out is one machine per customer. Customers rarely use the full machine, so a lot of paid-for power sits idle.</p>
+      <p>hosted.ai's technology splits one machine into smaller pieces so several customers can share it, each paying only for what they use. It works a bit like a co-working space that rents out desks instead of whole offices.</p>
+    </div>
+    <div class="analogy" aria-label="Before and after illustration">
+      <span class="label">The idea in one picture</span>
+      <div class="compare">
+        <div>
+          <span class="t">Before</span>
+          <div class="seats" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <p>One customer rents the whole machine and uses only part of it. The rest goes to waste.</p>
+        </div>
+        <div class="after">
+          <span class="t">With hosted.ai</span>
+          <div class="seats" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i></div>
+          <p>Many customers share the same machine, so far less of it sits unused.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="problem">
+  <div class="wrap">
+    <div class="head">
+      <span class="label">The problem</span>
+      <h2>Great technology, but hard to use</h2>
+      <p class="lede">The technology worked behind the scenes. Without simple screens, neither the companies selling the computing power nor their customers could get much out of it.</p>
+    </div>
+    <div class="problems">
+      <div class="pb">
+        <span class="who">For the company selling</span>
+        <h3>No clear picture</h3>
+        <p>Their machines were spread across many cities. They couldn't easily see what was running, what had broken, or what was sitting idle and earning nothing.</p>
+      </div>
+      <div class="pb">
+        <span class="who">For the company selling</span>
+        <h3>Hard to package and sell</h3>
+        <p>Splitting machines up was possible, but grouping the pieces into something customers could buy, and controlling who gets what, took a lot of technical effort.</p>
+      </div>
+      <div class="pb">
+        <span class="who">For the customer buying</span>
+        <h3>Confusing to buy, scary to pay for</h3>
+        <p>Customers didn't know what they were buying or what it would cost. When you pay by the minute, a bill you can't understand feels like a surprise charge.</p>
+      </div>
+    </div>
+    <p class="statement"><span>Problem statement</span>How might we let companies share their AI computers with many customers in a way that is easy to manage, easy to buy, and easy to trust?</p>
+  </div>
+</section>
+
+<section id="solution">
+  <div class="wrap">
+    <div class="head">
+      <span class="label">The solution</span>
+      <h2>Two apps for the two people involved</h2>
+      <p class="lede">Each side of the deal needs different things, so we designed two separate apps that share the same look and feel.</p>
+    </div>
+    <div class="two">
+      <div class="side">
+        <span class="label">Admin panel</span>
+        <h3>For the company that owns the machines</h3>
+        <p>See every machine and location in one place, spot problems and idle machines, and group machines into packages to sell.</p>
+        <a href="#admin">See the Admin panel ↓</a>
+      </div>
+      <div class="side">
+        <span class="label">User panel</span>
+        <h3>For the customers who rent them</h3>
+        <p>Buy computing power without needing help, see the price before paying, keep track of what's running, and understand every bill.</p>
+        <a href="#user">See the User panel ↓</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="admin">
+  <div class="wrap part">
+    <div class="part-head">
+      <span class="label">Solution 1 · Admin panel</span>
+      <h2>See everything, then fix what matters</h2>
+      <p class="lede">The Admin panel is for the company that owns the machines. Their machines are spread across many cities, rented by many customers, and running all day. Running the business well comes down to three questions: where everything is, what's working, and what's sitting idle and earning nothing.</p>
+      <p class="lede">Before this, getting those answers meant digging through technical tools, spreadsheets and command lines. We set out to put them on one screen that anyone on the operations team could read in seconds.</p>
+    </div>
+
+    <div class="brief">
+      <div>
+        <span class="label">Who uses it</span>
+        <h3>The operations team</h3>
+        <p>The people at the provider who keep the machines running, fix problems, and decide which machines go to which customers. They aren't always deep technical experts, and they're often under pressure when something breaks.</p>
+      </div>
+      <div>
+        <span class="label">What wasn't working</span>
+        <h3>Too much to track, too little visibility</h3>
+        <ul>
+          <li>No single view of every location and machine</li>
+          <li>Failures were found late, often after a customer complained</li>
+          <li>Idle machines were invisible, so money was left on the table</li>
+          <li>Grouping machines into packages to sell was slow and manual</li>
+        </ul>
+      </div>
+      <div class="solved">
+        <span class="label">What we did</span>
+        <h3>Start big, then zoom in</h3>
+        <ul>
+          <li>Every page opens with a few big numbers: total, working, problems</li>
+          <li>Colour-coded labels show status without reading the details</li>
+          <li>The same filters (city, customer, status) work on every page</li>
+          <li>Idle machines get their own tab so they're never missed</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="goal"><span>Design goal</span>An operator should know within five seconds of opening any page whether something needs their attention.</p>
+
+    <div class="feature">
+      <div class="text">
+        <span class="q">“Where are my machines, and are they all working?”</span>
+        <h3>Dashboard</h3>
+        <p>A map shows every location and whether it's active. The admin gets a picture of the whole business at a glance, without opening a single report.</p>
+      </div>
+      <figure><div class="shot"><img src="shots/10-admin-dashboard.png" alt="Admin dashboard showing a map of locations" loading="lazy" width="1440" height="800"></div></figure>
+    </div>
+
+    <div class="feature flip">
+      <div class="text">
+        <span class="q">“What's running right now, and what has failed?”</span>
+        <h3>Instances</h3>
+        <p>Every customer job running on the machines is in one list. Counts at the top show how many are running, stopped or failed, and filters narrow the list by city, customer or status in a couple of clicks.</p>
+        <div class="chips"><span class="chip ok">Running</span><span class="chip warn">Stopped</span><span class="chip bad">Terminated</span></div>
+      </div>
+      <figure><div class="shot"><img src="shots/20-admin-instances.png" alt="Instances page with counts of total, running and stopped jobs above a filterable list" loading="lazy" width="1440" height="946"></div></figure>
+    </div>
+
+    <div class="feature">
+      <div class="text">
+        <span class="q">“Which machines are earning money, and which are idle?”</span>
+        <h3>GPUs</h3>
+        <p>Total, used and unused machines are counted at the top. Unused machines get their own tab, because an idle machine is money left on the table, and this screen makes them impossible to miss.</p>
+      </div>
+      <figure><div class="shot"><img src="shots/21-admin-gpus.png" alt="GPU page with total, used and unused counts and a list split into all, assigned and unassigned" loading="lazy" width="1440" height="800"></div></figure>
+    </div>
+
+    <div class="feature flip">
+      <div class="text">
+        <span class="q">“How is this package performing?”</span>
+        <h3>Pool details</h3>
+        <p>Machines are grouped into “pools”, which are packages the company sells to customers. Each pool shows which machines are in it, which customers use it, and a simple ring showing how busy each machine is.</p>
+      </div>
+      <figure><div class="shot"><img src="shots/22-admin-pool.png" alt="Pool detail page listing machines in the pool with a usage percentage ring for each" loading="lazy" width="1440" height="800"></div></figure>
+    </div>
+  </div>
+</section>
+
+<section id="user">
+  <div class="wrap part">
+    <div class="part-head">
+      <span class="label">Solution 2 · User panel</span>
+      <h2>Buying computing power, made simple</h2>
+      <p class="lede">The User panel is for the customer: a company renting AI computing power for its team. They don't care about servers or cables. They want to get started quickly, keep their team organised and secure, get their work running, and know exactly what they'll pay.</p>
+      <p class="lede">The hard part is that this audience is wide. A developer wants to start work in minutes, a manager wants control over people and spending, and a finance person wants a bill that makes sense. We designed one product that serves all three without overwhelming any of them.</p>
+    </div>
+
+    <div class="brief">
+      <div>
+        <span class="label">Who uses it</span>
+        <h3>Three people in one company</h3>
+        <ul>
+          <li><b>Team admin:</b> sets up teams, invites people, controls access</li>
+          <li><b>Developer:</b> starts and stops work and uses ready-made tools</li>
+          <li><b>Billing contact:</b> checks invoices and keeps spending in check</li>
+        </ul>
+      </div>
+      <div>
+        <span class="label">What wasn't working</span>
+        <h3>Confusing, risky and hard to control</h3>
+        <ul>
+          <li>Customers couldn't tell what they were buying or how much they'd used</li>
+          <li>Pay-by-use bills felt like surprises</li>
+          <li>Managing who can access what took technical help</li>
+          <li>Setting up a working environment took too many steps</li>
+        </ul>
+      </div>
+      <div class="solved">
+        <span class="label">What we did</span>
+        <h3>One home for the whole team</h3>
+        <ul>
+          <li>A team home page with usage shown as simple progress bars</li>
+          <li>Billing that goes from the invoice down to the hour</li>
+          <li>Security settings as plain on/off switches and checkboxes</li>
+          <li>Ready-made setups people can start with one click</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="goal"><span>Design goal</span>A new customer should be able to sign up, invite their team and get their first job running without contacting support.</p>
+
+    <div class="feature">
+      <div class="text">
+        <span class="q">“How is my team doing?”</span>
+        <h3>Team home</h3>
+        <p>All of a customer's teams and projects are on the left. On the right are simple progress bars showing how much of each limit has been used, plus this month's bill. A green label shows that everything is healthy.</p>
+      </div>
+      <figure><div class="shot"><img src="shots/01-team-overview.png" alt="Team home with usage bars and team list" loading="lazy" width="1440" height="800"></div></figure>
+    </div>
+
+    <div class="feature flip">
+      <div class="text">
+        <span class="q">“What am I buying, and what will it cost?”</span>
+        <h3>Packages and running jobs</h3>
+        <p>Each package shows what's included and its monthly price, like a phone plan. Buying one takes three short steps, and the price per hour is shown before the customer confirms. Every job underneath has a clear coloured status.</p>
+        <div class="chips"><span class="chip ok">Starting</span><span class="chip warn">Stopping</span><span class="chip bad">Stopped</span><span class="chip bad">Error</span></div>
+      </div>
+      <figure><div class="shot tall"><img src="shots/06-gpuaas-pods.png" alt="Packages the team has bought, each with price and a list of running jobs with status labels" loading="lazy" width="1440" height="1405"></div></figure>
+    </div>
+
+    <div class="feature">
+      <div class="text">
+        <span class="q">“Why is my bill this amount?”</span>
+        <h3>Billing you can follow</h3>
+        <p>Invoices are at the top, followed by this month compared with last month, and then spending broken down by project. A detail panel lists exactly when each package was used and for how long, so every charge can be traced back to real usage.</p>
+      </div>
+      <figure><div class="shot tall"><img src="shots/04-billing.png" alt="Billing page with invoices, a monthly comparison chart and spending by project" loading="lazy" width="1206" height="1600"></div></figure>
+    </div>
+
+    <div class="feature flip">
+      <div class="text">
+        <span class="q">“Who in my company can use what?”</span>
+        <h3>Rules for teams</h3>
+        <p>Managers can set rules once, such as spending limits, prices and permissions, and apply them to any team. They don't have to set up each team from scratch, and every rule shows how many teams it affects.</p>
+      </div>
+      <figure><div class="shot"><img src="shots/02-policies.png" alt="Rules page with cards for each type of rule and how many teams use them" loading="lazy" width="1440" height="800"></div></figure>
+    </div>
+  </div>
+</section>
+
+<section id="impact">
+  <div class="wrap">
+    <div class="head">
+      <span class="label">Impact</span>
+      <h2>From idle machines to a fast-growing business</h2>
+      <p class="lede">hosted.ai launched publicly in 2025. The Admin and User panels are where its customers manage their machines and where their buyers rent computing power, so the product had to be clear enough to sell. Since then the company has raised funding from major investors and is forecasting hundreds of millions in revenue.</p>
+    </div>
+    <div class="numbers four">
+      <div class="num"><strong>$19M</strong><span>seed funding raised in March 2026, led by Creandum</span></div>
+      <div class="num"><strong>$250–350M</strong><span>revenue hosted.ai expects from its GPU marketplace in 2026</span></div>
+      <div class="num"><strong>$500M+</strong><span>in sales pipeline</span></div>
+      <div class="num"><strong>Up to 5×</strong><span>more use from each GPU, compared with renting one machine per customer</span></div>
+    </div>
+    <p class="src" style="margin:14px 0 56px">These are hosted.ai's own published figures and forecasts, reported by <a href="https://hosted.ai/resources/hostedai-closes-19m-seed-round-to-transform-gpu-infrastructure-economics/">hosted.ai</a>, <a href="https://siliconangle.com/2026/03/19/hosted-ai-raises-19m-pool-gpu-capacity-increasing-efficiency-neocloud-infrastructure/">SiliconANGLE</a> and <a href="https://www.futuriom.com/articles/news/startup-profile-hosted-ai-accelerates-gpu-utilization/2026/11">Futuriom</a>. They reflect the whole company's work, not the design alone.</p>
+    <div class="bigrow">
+      <div class="prose">
+        <h3>More hours sold from every machine</h3>
+        <p>Sharing a machine between customers means far more of its time gets paid for. The screens we designed are where that happens: operators package machines into pools, and customers rent a slice of them in a few clicks.</p>
+        <p class="src">hosted.ai's published example, measured on its own cloud, packet.ai.</p>
+      </div>
+      <div class="bars" aria-label="Rentable hours per machine per month">
+        <div class="bar">
+          <div class="top"><span>One customer per machine</span><span>730 hrs</span></div>
+          <div class="track"><div class="fill" style="width:40%"></div></div>
+        </div>
+        <div class="bar">
+          <div class="top"><span>Shared with hosted.ai</span><span>1,825 hrs</span></div>
+          <div class="track"><div class="fill b" style="width:100%"></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="impact">
+      <div class="card">
+        <span class="label">For the business</span>
+        <ul>
+          <li>Idle machines are easy to see, so they can be put to work</li>
+          <li>Machines can be packaged and sold to many customers</li>
+          <li>Problems are spotted early instead of after customers complain</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="label">For customers</span>
+        <ul>
+          <li>Buy computing power in a few steps, without needing support</li>
+          <li>See the price before paying</li>
+          <li>Understand exactly what each charge on the bill is for</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="label">For the product team</span>
+        <ul>
+          <li>A shared design language across both apps</li>
+          <li>Reusable building blocks for new features</li>
+          <li>Every error and empty screen designed, not left to chance</li>
+        </ul>
+      </div>
+    </div>
+    <div class="numbers">
+      <div class="num"><strong>870+</strong><span>screens and states designed</span></div>
+      <div class="num"><strong>2</strong><span>apps sharing one design system</span></div>
+      <div class="num"><strong>8</strong><span>types of team rules, all set up the same simple way</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="learnings">
+  <div class="wrap">
+    <div class="head">
+      <span class="label">What we learned</span>
+      <h2>Lessons from this project</h2>
+    </div>
+    <div class="learn">
+      <div><h3>Use the customer's words</h3><p>Technical names make sense to engineers and nobody else. Labelling things the way customers talk about them made the product much easier to understand.</p></div>
+      <div><h3>Show the price early</h3><p>Paying by usage feels risky. Showing the cost before people commit built more trust than any explanation on the billing page.</p></div>
+      <div><h3>Design for things going wrong</h3><p>Machines fail and limits get hit. Designing those moments carefully, instead of only the happy path, made the product feel dependable.</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>hosted.ai · Admin panel and User panel</span>
+    <span>UX/UI case study</span>
+  </div>
+</footer>
